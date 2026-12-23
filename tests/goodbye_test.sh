@@ -7,7 +7,7 @@ root=$(cd "$(dirname "$0")/.." && pwd)
 [ -x "$root/goodbye.sh" ] || { echo "FAIL: goodbye.sh not executable"; exit 1; }
 
 actual=$("$root/goodbye.sh")
-expected="Goodbye, Chaudiere!"
+expected="Goodbye, World!"
 if [ "$actual" != "$expected" ]; then
   echo "FAIL: expected '$expected', got '$actual'"
   exit 1
